@@ -85,7 +85,7 @@ addRequest bf bfi (RequestStore m) =
          -- there are bugs in `Typeable` or `Map` then we'll get an
          -- error instead of a crash.  The overhead is negligible.
 
-  -- a type conversion only, so we can get the type of the reqeusts from
+  -- a type conversion only, so we can get the type of the requests from
   -- the list of BlockedFetch.
   getR :: [BlockedFetch r1] -> r1 a
   getR _ = undefined

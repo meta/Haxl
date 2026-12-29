@@ -277,7 +277,7 @@ type Haxl a = GenHaxl () a
 
 The point of the `GenHaxl` type is that you can pass some
 application-specific data through the computation and to the data
-sources by instantiating the first paramter (here just `()`) with your
+sources by instantiating the first parameter (here just `()`) with your
 own type.
 
 In the file [TestFB.hs](./TestFB.hs) you can find a simple example
